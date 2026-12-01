@@ -1,5 +1,18 @@
 [
  {
+  "month": "2026-12",
+  "checked_at": "2026-12-01T21:04:34.209Z",
+  "total": 70,
+  "problems": 16,
+  "counts": {
+   "https_valid": 54,
+   "inconclusive": 11,
+   "offline": 3,
+   "redirected": 1,
+   "parked": 1
+  }
+ },
+ {
   "month": "2026-11",
   "checked_at": "2026-11-01T10:27:59.678Z",
   "total": 70,
